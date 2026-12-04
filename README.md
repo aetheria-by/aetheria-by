@@ -2,11 +2,11 @@
 
 ## De domínio público
 
-Tudo o que é publicado neste perfil é de domínio público. Não pertence a ninguém e é oferecido a todos.
+Tudo quanto neste perfil se publica é de domínio público. A ninguém pertence; a todos se oferece.
 
-Quem chegar aqui pode pegar, ler, copiar, estudar, ensinar, republicar e usar em trabalho profissional, em ciência, em aula ou por pura curiosidade. Nada é cobrado, nada é proibido e não há o que temer em relação a direitos autorais ou processos judiciais.
+Quem aqui chegar pode tomar, ler, copiar, estudar, ensinar e publicar de novo, para uso profissional, científico, acadêmico ou mera curiosidade. Nada se cobra, nada se proíbe, e nada há a temer quanto a direitos de autor ou a processos judiciais.
 
-Não há dono, não há porteiro e não é preciso pedir licença. O que foi feito foi feito para ser usado.
+Não há dono, não há porteiro, não há licença a pedir. O que se fez, fez-se para ser usado.
 
 ## Os trabalhos
 

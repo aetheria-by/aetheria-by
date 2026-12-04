@@ -1,16 +1,16 @@
-## Hi there 👋
+# Aetheria
 
-<!--
-**aetheria-by/aetheria-by** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A leucotomia apagou o candeeiro da cabeça; o espaço, o sol do céu. Entre essas noites, alguém ficou de pé, com lanterna e bisturi, buscando a luz.
 
-Here are some ideas to get you started:
+## De domínio público
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+De domínio público é tudo quanto neste perfil se publica. A ninguém pertence, a todos se oferece.
+
+Quem aqui chegar, tome, leia, copie, estude, ensine, publique de novo, use em trabalho profissional, em ciência, em aula, em curiosidade pura. Nada se cobra, nada se proíbe, nada se há de temer quanto a direitos de autor ou a processos judiciais.
+
+Não há dono, não há porteiro, não há licença a pedir. O que se fez, fez-se para ser usado.
+
+## Os trabalhos
+
+- Correspondência Combinatória entre Horizonte e Entropia — correspondência matemática exploratória entre entropia de horizonte e função gama, com dinâmica condicional, sem alegação de cosmologia validada.
+- Litopanspermia Marte–Terra — evidências, experimentos, modelos e hipóteses sobre litopanspermia entre Marte e a Terra. A entrega de tijolos, observada; a entrega de vida, não demonstrada.

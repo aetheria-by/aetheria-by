@@ -1,3 +1,8 @@
+**Языки:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇷🇺<br>**[Русский](README.ru.md)** |
+|:---:|:---:|:---:|
+
 # Aetheria
 
 ## Общественное достояние

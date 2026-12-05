@@ -1,0 +1,14 @@
+# Aetheria
+
+## Public domain
+
+Everything published in this profile is in the public domain. It belongs to no one; it is offered to all.
+
+Anyone who comes here may take, read, copy, study, teach and publish it again, for professional, scientific, academic use, or out of mere curiosity. Nothing is charged, nothing is forbidden, and there is nothing to fear as regards copyright or legal proceedings.
+
+There is no owner, no licence to ask for. What was made was made to be used.
+
+## The works
+
+- Combinatorial Horizon-Entropy Correspondence — an exploratory mathematical correspondence between horizon entropy and the gamma function, with conditional dynamics, making no claim of validated cosmology.
+- Lithopanspermia Mars–Earth — evidence, experiments, models and hypotheses on lithopanspermia between Mars and Earth. Delivery of the building blocks, observed; delivery of life, not demonstrated.

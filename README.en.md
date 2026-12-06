@@ -15,8 +15,13 @@ There is no owner, no licence to ask for. What was made was made to be used.
 
 ## The works
 
-- Combinatorial Horizon-Entropy Correspondence — an exploratory mathematical correspondence between horizon entropy and the gamma function, with conditional dynamics, making no claim of validated cosmology.
-- Lithopanspermia Mars–Earth — evidence, experiments, models and hypotheses on lithopanspermia between Mars and Earth. Delivery of the building blocks, observed; delivery of life, not demonstrated.
-- Enceladus and its oceans — independent research on the Enceladus plume, the ocean beneath the ice and hypotheses for the origin of methane. Work in progress; no detection of life is claimed.
-- Alzheimer SEA-AD — study and research materials, exploratory and aggregate, with no medical results.
-- AADR/SCZ — focal SST validation in schizophrenia, research and study, with no medical or clinical result.
+### Cosmos and origin of life
+
+- [Combinatorial Horizon-Entropy Correspondence](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — an exploratory mathematical correspondence between horizon entropy and the gamma function, with conditional dynamics, making no claim of validated cosmology.
+- [Lithopanspermia Mars–Earth](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidence, experiments, models and hypotheses on lithopanspermia between Mars and Earth. Delivery of the building blocks, observed; delivery of life, not demonstrated.
+- [Enceladus and its oceans](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — independent research on the Enceladus plume, the ocean beneath the ice and hypotheses for the origin of methane. Work in progress; no detection of life is claimed.
+
+### Health
+
+- [Alzheimer SEA-AD](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) — study and research materials, exploratory and aggregate, with no medical results.
+- [AADR/SCZ](https://www.github.com/aetheria-by/aetheria-aadr-scz) — focal SST validation in schizophrenia, research and study, with no medical or clinical result.

@@ -15,8 +15,13 @@ Não há dono, não há licença a pedir. O que se fez, fez-se para ser usado.
 
 ## Os trabalhos
 
-- Correspondência Combinatória entre Horizonte e Entropia — correspondência matemática exploratória entre entropia de horizonte e função gama, com dinâmica condicional, sem alegação de cosmologia validada.
-- Litopanspermia Marte–Terra — evidências, experimentos, modelos e hipóteses sobre litopanspermia entre Marte e a Terra. A entrega de tijolos, observada; a entrega de vida, não demonstrada.
-- Encélado e seus oceanos — pesquisa independente sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. Trabalho em desenvolvimento; não há detecção de vida afirmada.
-- Alzheimer SEA-AD — materiais de estudo e pesquisa, exploratórios e agregados, sem resultados médicos.
-- AADR/SCZ — validação focal SST em esquizofrenia, pesquisa e estudo, sem resultado médico ou clínico.
+### Cosmos e origem da vida
+
+- [Correspondência Combinatória entre Horizonte e Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — correspondência matemática exploratória entre entropia de horizonte e função gama, com dinâmica condicional, sem alegação de cosmologia validada.
+- [Litopanspermia Marte–Terra](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidências, experimentos, modelos e hipóteses sobre litopanspermia entre Marte e a Terra. A entrega de tijolos, observada; a entrega de vida, não demonstrada.
+- [Encélado e seus oceanos](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — pesquisa independente sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. Trabalho em desenvolvimento; não há detecção de vida afirmada.
+
+### Saúde
+
+- [Alzheimer SEA-AD](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) — materiais de estudo e pesquisa, exploratórios e agregados, sem resultados médicos.
+- [AADR/SCZ](https://www.github.com/aetheria-by/aetheria-aadr-scz) — validação focal SST em esquizofrenia, pesquisa e estudo, sem resultado médico ou clínico.

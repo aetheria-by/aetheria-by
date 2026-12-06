@@ -17,8 +17,13 @@ No hi ha propietari, no hi ha llicència a demanar. Allò que es va fer, es va f
 
 ## Els treballs
 
-- Correspondència Combinatòria entre Horitzó i Entropia — correspondència matemàtica exploratòria entre entropia d’horitzó i funció gamma, amb dinàmica condicional, sense al·legació de cosmologia validada.
-- Litopanspèrmia Mart–Terra — evidències, experiments, models i hipòtesis sobre litopanspèrmia entre Mart i la Terra. El lliurament dels maons, observat; el lliurament de la vida, no demostrat.
-- Encèlad i els seus oceans — recerca independent sobre la ploma d'Encèlad, l'oceà sota el gel i les hipòtesis sobre l'origen del metà. Treball en curs; no s'afirma cap detecció de vida.
-- Alzheimer SEA-AD — materials d'estudi i recerca, exploratoris i agregats, sense resultats mèdics.
-- AADR/SCZ — validació focal SST en esquizofrènia, recerca i estudi, sense resultat mèdic ni clínic.
+### Cosmos i origen de la vida
+
+- [Correspondència Combinatòria entre Horitzó i Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — correspondència matemàtica exploratòria entre entropia d’horitzó i funció gamma, amb dinàmica condicional, sense al·legació de cosmologia validada.
+- [Litopanspèrmia Mart–Terra](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidències, experiments, models i hipòtesis sobre litopanspèrmia entre Mart i la Terra. El lliurament dels maons, observat; el lliurament de la vida, no demostrat.
+- [Encèlad i els seus oceans](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — recerca independent sobre la ploma d'Encèlad, l'oceà sota el gel i les hipòtesis sobre l'origen del metà. Treball en curs; no s'afirma cap detecció de vida.
+
+### Salut
+
+- [Alzheimer SEA-AD](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) — materials d'estudi i recerca, exploratoris i agregats, sense resultats mèdics.
+- [AADR/SCZ](https://www.github.com/aetheria-by/aetheria-aadr-scz) — validació focal SST en esquizofrènia, recerca i estudi, sense resultat mèdic ni clínic.

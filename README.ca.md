@@ -1,7 +1,7 @@
 **Idiomes:**
 
-| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 > Traducció al català de [README.md](README.md). L’original en portuguès és l’autoritatiu.
 
@@ -21,3 +21,4 @@ No hi ha propietari, no hi ha llicència a demanar. Allò que es va fer, es va f
 - Litopanspèrmia Mart–Terra — evidències, experiments, models i hipòtesis sobre litopanspèrmia entre Mart i la Terra. El lliurament dels maons, observat; el lliurament de la vida, no demostrat.
 - Encèlad i els seus oceans — recerca independent sobre la ploma d'Encèlad, l'oceà sota el gel i les hipòtesis sobre l'origen del metà. Treball en curs; no s'afirma cap detecció de vida.
 - Alzheimer SEA-AD — materials d'estudi i recerca, exploratoris i agregats, sense resultats mèdics.
+- AADR/SCZ — validació focal SST en esquizofrènia, recerca i estudi, sense resultat mèdic ni clínic.

@@ -1,7 +1,7 @@
 **Idiomas:**
 
-| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Aetheria
 
@@ -19,3 +19,4 @@ Não há dono, não há licença a pedir. O que se fez, fez-se para ser usado.
 - Litopanspermia Marte–Terra — evidências, experimentos, modelos e hipóteses sobre litopanspermia entre Marte e a Terra. A entrega de tijolos, observada; a entrega de vida, não demonstrada.
 - Encélado e seus oceanos — pesquisa independente sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. Trabalho em desenvolvimento; não há detecção de vida afirmada.
 - Alzheimer SEA-AD — materiais de estudo e pesquisa, exploratórios e agregados, sem resultados médicos.
+- AADR/SCZ — validação focal SST em esquizofrenia, pesquisa e estudo, sem resultado médico ou clínico.

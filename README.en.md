@@ -17,3 +17,5 @@ There is no owner, no licence to ask for. What was made was made to be used.
 
 - Combinatorial Horizon-Entropy Correspondence — an exploratory mathematical correspondence between horizon entropy and the gamma function, with conditional dynamics, making no claim of validated cosmology.
 - Lithopanspermia Mars–Earth — evidence, experiments, models and hypotheses on lithopanspermia between Mars and Earth. Delivery of the building blocks, observed; delivery of life, not demonstrated.
+- Enceladus and its oceans — independent research on the Enceladus plume, the ocean beneath the ice and hypotheses for the origin of methane. Work in progress; no detection of life is claimed.
+- Alzheimer SEA-AD — study and research materials, exploratory and aggregate, with no medical results.

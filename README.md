@@ -17,3 +17,5 @@ Não há dono, não há licença a pedir. O que se fez, fez-se para ser usado.
 
 - Correspondência Combinatória entre Horizonte e Entropia — correspondência matemática exploratória entre entropia de horizonte e função gama, com dinâmica condicional, sem alegação de cosmologia validada.
 - Litopanspermia Marte–Terra — evidências, experimentos, modelos e hipóteses sobre litopanspermia entre Marte e a Terra. A entrega de tijolos, observada; a entrega de vida, não demonstrada.
+- Encélado e seus oceanos — pesquisa independente sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. Trabalho em desenvolvimento; não há detecção de vida afirmada.
+- Alzheimer SEA-AD — materiais de estudo e pesquisa, exploratórios e agregados, sem resultados médicos.

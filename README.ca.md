@@ -22,6 +22,7 @@ No hi ha propietari, no hi ha llicència a demanar. Allò que es va fer, es va f
 - [Correspondència Combinatòria entre Horitzó i Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — correspondència matemàtica exploratòria entre entropia d’horitzó i funció gamma, amb dinàmica condicional, sense al·legació de cosmologia validada.
 - [Litopanspèrmia Mart–Terra](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidències, experiments, models i hipòtesis sobre litopanspèrmia entre Mart i la Terra. El lliurament dels maons, observat; el lliurament de la vida, no demostrat.
 - [Encèlad i els seus oceans](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — recerca independent sobre la ploma d'Encèlad, l'oceà sota el gel i les hipòtesis sobre l'origen del metà. Treball en curs; no s'afirma cap detecció de vida.
+- [Aetheria](https://www.github.com/aetheria-by/aetheria) — app d'astronomia per a Android: la nit i el dia del cel, Via Làctia, Lluna, planetes, satèl·lits i avisos, sense comptes i sense anuncis.
 
 ### Salut
 

@@ -20,6 +20,7 @@ Não há dono, não há licença a pedir. O que se fez, fez-se para ser usado.
 - [Correspondência Combinatória entre Horizonte e Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — correspondência matemática exploratória entre entropia de horizonte e função gama, com dinâmica condicional, sem alegação de cosmologia validada.
 - [Litopanspermia Marte–Terra](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidências, experimentos, modelos e hipóteses sobre litopanspermia entre Marte e a Terra. A entrega de tijolos, observada; a entrega de vida, não demonstrada.
 - [Encélado e seus oceanos](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — pesquisa independente sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. Trabalho em desenvolvimento; não há detecção de vida afirmada.
+- [Aetheria](https://www.github.com/aetheria-by/aetheria) — aplicativo de astronomia para Android: a noite e o dia do céu, Via Láctea, Lua, planetas, satélites e alertas, sem contas e sem anúncios.
 
 ### Saúde
 

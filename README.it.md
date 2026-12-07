@@ -17,10 +17,10 @@ Non c'è un proprietario, non c'è una licenza da chiedere. Ciò che si è fatto
 
 ### Cosmo e origine della vita
 
+- [Aetheria](https://www.github.com/aetheria-by/aetheria) — app di astronomia per Android: la notte e il giorno del cielo, Via Lattea, Luna, pianeti, satelliti e avvisi, senza account e senza pubblicità.
 - [Corrispondenza Combinatoria tra Orizzonte ed Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — corrispondenza matematica esplorativa tra entropia di orizzonte e funzione gamma, con dinamica condizionale, senza alcuna affermazione di cosmologia validata.
 - [Litopanspermia Marte–Terra](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidenze, esperimenti, modelli e ipotesi sulla litopanspermia tra Marte e la Terra. La consegna dei mattoni, osservata; la consegna della vita, non dimostrata.
 - [Encelado e i suoi oceani](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — ricerca indipendente sul pennacchio di Encelado, l'oceano sotto il ghiaccio e le ipotesi sull'origine del metano. Lavoro in corso; nessuna rilevazione di vita affermata.
-- [Aetheria](https://www.github.com/aetheria-by/aetheria) — app di astronomia per Android: la notte e il giorno del cielo, Via Lattea, Luna, pianeti, satelliti e avvisi, senza account e senza pubblicità.
 
 ### Salute
 

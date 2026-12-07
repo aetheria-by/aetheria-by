@@ -17,10 +17,10 @@ There is no owner, no licence to ask for. What was made was made to be used.
 
 ### Cosmos and origin of life
 
+- [Aetheria](https://www.github.com/aetheria-by/aetheria) — astronomy app for Android: the night and day of the sky, Milky Way, Moon, planets, satellites and alerts, with no accounts and no adverts.
 - [Combinatorial Horizon-Entropy Correspondence](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — an exploratory mathematical correspondence between horizon entropy and the gamma function, with conditional dynamics, making no claim of validated cosmology.
 - [Lithopanspermia Mars–Earth](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidence, experiments, models and hypotheses on lithopanspermia between Mars and Earth. Delivery of the building blocks, observed; delivery of life, not demonstrated.
 - [Enceladus and its oceans](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — independent research on the Enceladus plume, the ocean beneath the ice and hypotheses for the origin of methane. Work in progress; no detection of life is claimed.
-- [Aetheria](https://www.github.com/aetheria-by/aetheria) — astronomy app for Android: the night and day of the sky, Milky Way, Moon, planets, satellites and alerts, with no accounts and no adverts.
 
 ### Health
 

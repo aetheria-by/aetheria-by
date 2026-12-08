@@ -20,4 +20,3 @@ Os zips são recortes do código, não aplicativos independentes: sozinhos, não
 - [Diário de observação](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/diario-de-observacao.zip) — registra as suas observações do céu. diario-de-observacao.zip (15 KB)
 - [Corpos menores e história](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/corpos-menores-e-historia.zip) — asteroides, objetos históricos e os astrônomos. corpos-menores-e-historia.zip (9 KB)
 - [Widgets de astronomia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/widgets-de-astronomia.zip) — os widgets de astronomia para a tela inicial. widgets-de-astronomia.zip (5 KB)
-- [Novidades da 13.8.1](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/novidades-13-8-1.zip) — as funções novas da 13.8.1: memória do céu, lista da noite e apagão. novidades-13-8-1.zip (17 KB)

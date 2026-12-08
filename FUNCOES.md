@@ -1,6 +1,6 @@
 # Funcionalidades do Aetheria — códigos
 
-Cada funcionalidade de astronomia do Aetheria tem o código num zip próprio, abaixo. O código foi criado pelos autores do Aetheria e o uso é autorizado somente para fins não comerciais. Este aplicativo foi reconstruído para fins de astronomia a partir do Expressive Weather, de visiuun (https://github.com/visiuun/expressive-weather), licenciado sob CC BY-NC 4.0 — o código-base continua sob essa licença, e os créditos ao visiuun devem ser mantidos. O Aetheria não pede crédito para si.
+Cada funcionalidade de astronomia do Aetheria tem o código num zip próprio, abaixo. O código foi criado pelos autores do Aetheria e o uso é autorizado somente para fins não comerciais. O Aetheria não pede crédito para si.
 
 Os zips são recortes do código, não aplicativos independentes: sozinhos, não compilam nem funcionam — dependem do código-base do aplicativo, que ficou de fora.
 

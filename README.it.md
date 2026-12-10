@@ -15,6 +15,7 @@ Il codice di Aetheria può essere preso, letto, copiato, studiato, insegnato e r
 
 - [Aetheria](https://www.github.com/aetheria-by/aetheria) — app di astronomia per Android: la notte e il giorno del cielo, Via Lattea, Luna, pianeti, satelliti e avvisi. Senza account, senza pubblicità.
   - [Funzionalità e codici di Aetheria](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) — il codice di ogni funzionalità di astronomia, in un proprio zip.
+- [Turn Off Sensors](https://github.com/aetheria-by/TurnOffSensors) — modulo per KernelSU e Magisk, basato sull'originale di [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): spegne la fotocamera e il microfono quando lo schermo si spegne, e li riaccende quando si accende. Android 10-18.
 
 ### Cosmo e origine della vita
 

@@ -15,6 +15,7 @@
 
 - [Aetheria](https://www.github.com/aetheria-by/aetheria) — приложение для астрономии на Android: ночь и день неба, Млечный Путь, Луна, планеты, спутники и уведомления. Без учётных записей, без рекламы.
   - [Функции и код Aetheria](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) — код каждой астрономической функции, в отдельном zip.
+- [Turn Off Sensors](https://github.com/aetheria-by/TurnOffSensors) — модуль для KernelSU и Magisk, основанный на оригинале [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): отключает камеру и микрофон, когда экран гаснет, и включает снова, когда он загорается. Android 10–18.
 
 ### Космос и происхождение жизни
 

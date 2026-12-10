@@ -4,6 +4,8 @@ Cada funcionalidade de astronomia do Aetheria tem o código num zip próprio, ab
 
 Os zips são recortes do código, não aplicativos independentes: sozinhos, não compilam nem funcionam — dependem do código-base do aplicativo, que ficou de fora.
 
+Estes zips trazem o código atual (13.8.121). As versões anteriores, da 13.8.115, estão guardadas na release [Funcionalidades de astronomia do Aetheria — versões da 13.8.115](https://github.com/aetheria-by/aetheria/releases/tag/funcionalidades-astronomia-13-8-115) — podes escolher qual usar.
+
 - [Carta do céu](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/carta-do-ceu.zip) — o mapa do céu em tempo real: estrelas, constelações, planetas, Lua e Via Láctea; tocar num objeto abre a ficha dele. carta-do-ceu.zip (89 KB)
 - [Órbita e zoom nos planetas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/orbita-zoom-planetas.zip) — o mapa de órbita de cada planeta, com todas as luas nas distâncias próximas das reais; do mapa do Sol dá para entrar na órbita de um planeta. orbita-zoom-planetas.zip (32 KB)
 - [Cartões de detalhe](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/cartoes-detalhe.zip) — a ficha completa de qualquer objeto: descrição, dados e foto real. cartoes-detalhe.zip (78 KB)

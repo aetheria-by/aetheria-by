@@ -5,7 +5,7 @@
 
 > Traducció al català de [README.md](README.md). L’original en portuguès és l’autoritatiu.
 
-# Aetheria
+# Aetheria (Error 417)
 
 ## Llicència — ús no comercial
 
@@ -18,6 +18,7 @@ El codi d'Aetheria es pot prendre, llegir, copiar, estudiar, ensenyar i tornar a
 - [Aetheria](https://www.github.com/aetheria-by/aetheria) — app d'astronomia per a Android: la nit i el dia del cel, Via Làctia, Lluna, planetes, satèl·lits i avisos. Sense comptes, sense anuncis.
   - [Funcionalitats i codis d'Aetheria](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) — el codi de cada funcionalitat d'astronomia, en un zip propi.
 - [Turn Off Sensors](https://github.com/aetheria-by/TurnOffSensors) — mòdul per a KernelSU i Magisk, basat en l'original de [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): apaga la càmera i el micròfon quan la pantalla s'apaga, i els torna a encendre quan s'encén. Android 10-18.
+- [Linger](https://github.com/aetheria-by/linger) — mòdul per a KernelSU: manté les apps a la RAM amb la pantalla apagada, obertura ràpida i fluïdesa a 60 Hz sense tallar notificacions ni apps.
 
 ### Cosmos i origen de la vida
 

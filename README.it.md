@@ -3,7 +3,7 @@
 | 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
 |:---:|:---:|:---:|:---:|:---:|
 
-# Aetheria
+# Aetheria (Error 417)
 
 ## Licenza — uso non commerciale
 
@@ -16,6 +16,7 @@ Il codice di Aetheria può essere preso, letto, copiato, studiato, insegnato e r
 - [Aetheria](https://www.github.com/aetheria-by/aetheria) — app di astronomia per Android: la notte e il giorno del cielo, Via Lattea, Luna, pianeti, satelliti e avvisi. Senza account, senza pubblicità.
   - [Funzionalità e codici di Aetheria](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) — il codice di ogni funzionalità di astronomia, in un proprio zip.
 - [Turn Off Sensors](https://github.com/aetheria-by/TurnOffSensors) — modulo per KernelSU e Magisk, basato sull'originale di [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): spegne la fotocamera e il microfono quando lo schermo si spegne, e li riaccende quando si accende. Android 10-18.
+- [Linger](https://github.com/aetheria-by/linger) — modulo per KernelSU: mantiene le app nella RAM a schermo spento, apertura rapida e fluidità a 60 Hz senza tagliare notifiche o app.
 
 ### Cosmo e origine della vita
 

@@ -1,6 +1,6 @@
 # Funcionalidades do Aetheria — códigos
 
-Cada funcionalidade de astronomia do Aetheria tem o código num zip próprio, abaixo. O código foi criado pelos autores do Aetheria e o uso é autorizado somente para fins não comerciais. O Aetheria não pede crédito para si.
+Cada funcionalidade de astronomia do Aetheria tem o código num zip próprio, abaixo. O uso é autorizado somente para fins não comerciais. O Aetheria não pede crédito para si.
 
 Os zips são recortes do código, não aplicativos independentes: sozinhos, não compilam nem funcionam — dependem do código-base do aplicativo, que ficou de fora.
 
@@ -10,7 +10,7 @@ Os zips são recortes do código, não aplicativos independentes: sozinhos, não
 - [Realidade aumentada](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/realidade-aumentada.zip) — aponta o celular para o céu e vê os objetos sobrepostos ao céu real. realidade-aumentada.zip (21 KB)
 - [Catálogo Messier](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/catalogo-messier.zip) — os 110 objetos Messier, todos com foto real. catalogo-messier.zip (11 KB)
 - [Luas dos planetas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/luas-dos-planetas.zip) — todas as luas dos planetas, com os dados de cada uma. luas-dos-planetas.zip (12 KB)
-- [Fotos reais](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-reais.zip) — as 248 fotos reais dos objetos do aplicativo, com os créditos. fotos-reais.zip (65,6 MB)
+- [Fotos reais](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-reais.zip) — as 217 fotos reais dos objetos do aplicativo, com os créditos. fotos-reais.zip (65,6 MB)
 - [Busca de objetos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/busca-de-objetos.zip) — procura qualquer objeto ou corpo e abre a ficha dele. busca-de-objetos.zip (31 KB)
 - [Apontador](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/apontador.zip) — aponta para um objeto no céu e guia até encontrá-lo. apontador.zip (19 KB)
 - [Cálculos astronômicos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculos-astronomicos.zip) — posições, nascer e pôr do sol e da Lua, visibilidade e clima espacial. calculos-astronomicos.zip (14 KB)

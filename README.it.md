@@ -5,24 +5,24 @@
 
 # Aetheria
 
-## Di dominio pubblico
+## Licenza — uso non commerciale
 
-Tutto quanto si pubblica in questo profilo è di dominio pubblico. Non appartiene a nessuno; si offre a tutti.
-
-Chiunque arrivi qui può prendere, leggere, copiare, studiare, insegnare e pubblicare di nuovo, per uso professionale, scientifico, accademico o per semplice curiosità. Nulla si fa pagare, nulla si vieta, e nulla c'è da temere riguardo ai diritti d'autore o ai procedimenti giudiziari.
-
-Non c'è un proprietario, non c'è una licenza da chiedere. Ciò che si è fatto, si è fatto per essere usato.
+Il codice di Aetheria può essere preso, letto, copiato, studiato, insegnato e ripubblicato, per uso professionale, scientifico, accademico o per semplice curiosità. Non può essere commercializzato, in tutto o in parte. Chi lo modifica deve dichiararlo e non può usare il nome Aetheria per suggerire che sia l'originale o che sia approvato. Il credito è richiesto solo quando chi usa il codice è un'azienda, per fini non commerciali (gratuiti). Il codice è fornito "così com'è", senza garanzie.
 
 ## I lavori
 
+### Codici e programmazione
+
+- [Aetheria](https://www.github.com/aetheria-by/aetheria) — app di astronomia per Android: la notte e il giorno del cielo, Via Lattea, Luna, pianeti, satelliti e avvisi. Senza account, senza pubblicità.
+  - [Funzionalità e codici di Aetheria](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) — il codice di ogni funzionalità di astronomia, in un proprio zip.
+
 ### Cosmo e origine della vita
 
-- [Aetheria](https://www.github.com/aetheria-by/aetheria) — app di astronomia per Android: la notte e il giorno del cielo, Via Lattea, Luna, pianeti, satelliti e avvisi, senza account e senza pubblicità.
-- [Corrispondenza Combinatoria tra Orizzonte ed Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — corrispondenza matematica esplorativa tra entropia di orizzonte e funzione gamma, con dinamica condizionale, senza alcuna affermazione di cosmologia validata.
+- [Corrispondenza Combinatoria tra Orizzonte ed Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — corrispondenza matematica esplorativa tra entropia di orizzonte e funzione gamma, con dinamica condizionale. Senza alcuna affermazione di cosmologia validata.
 - [Litopanspermia Marte–Terra](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidenze, esperimenti, modelli e ipotesi sulla litopanspermia tra Marte e la Terra. La consegna dei mattoni, osservata; la consegna della vita, non dimostrata.
-- [Encelado e i suoi oceani](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — ricerca indipendente sul pennacchio di Encelado, l'oceano sotto il ghiaccio e le ipotesi sull'origine del metano. Lavoro in corso; nessuna rilevazione di vita affermata.
+- [Encélado e i suoi oceani](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — ricerca sul pennacchio di Encelado, l'oceano sotto il ghiaccio e le ipotesi sull'origine del metano. Lavoro in corso; nessuna rilevazione di vita affermata.
 
 ### Salute
 
-- [Alzheimer SEA-AD](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) — materiali di studio e di ricerca, esplorativi e aggregati, senza risultati medici.
-- [AADR/SCZ](https://www.github.com/aetheria-by/aetheria-aadr-scz) — validazione focale SST nella schizofrenia, ricerca e studio, senza risultato medico o clinico.
+- [Alzheimer SEA-AD](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) — materiali di studio e di ricerca, esplorativi e aggregati. Senza risultati medici.
+- [AADR/SCZ](https://www.github.com/aetheria-by/aetheria-aadr-scz) — validazione focale SST nella schizofrenia, ricerca e studio. Senza risultato medico o clinico.

@@ -7,24 +7,24 @@
 
 # Aetheria
 
-## De domini públic
+## Llicència — ús no comercial
 
-Tot allò que es publica en aquest perfil és de domini públic. No pertany a ningú; s’ofereix a tothom.
-
-Qui hi arribi pot prendre, llegir, copiar, estudiar, ensenyar i publicar de nou, per a ús professional, científic, acadèmic o mera curiositat. Res no es cobra, res no es prohibeix, i no hi ha res a témer pel que fa als drets d’autor o als processos judicials.
-
-No hi ha propietari, no hi ha llicència a demanar. Allò que es va fer, es va fer per ser usat.
+El codi d'Aetheria es pot prendre, llegir, copiar, estudiar, ensenyar i tornar a publicar, per a ús professional, científic, acadèmic o per mera curiositat. No es pot comercialitzar, en tot o en part. Qui el modifiqui ha de dir-ho i no pot fer servir el nom Aetheria per suggerir que és l'original o que té l'aval. El crèdit només s'exigeix quan qui fa servir el codi és una empresa, amb finalitats no comercials (gratuïtes). El codi es proporciona «tal com està», sense garanties.
 
 ## Els treballs
 
+### Codis i programació
+
+- [Aetheria](https://www.github.com/aetheria-by/aetheria) — app d'astronomia per a Android: la nit i el dia del cel, Via Làctia, Lluna, planetes, satèl·lits i avisos. Sense comptes, sense anuncis.
+  - [Funcionalitats i codis d'Aetheria](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) — el codi de cada funcionalitat d'astronomia, en un zip propi.
+
 ### Cosmos i origen de la vida
 
-- [Aetheria](https://www.github.com/aetheria-by/aetheria) — app d'astronomia per a Android: la nit i el dia del cel, Via Làctia, Lluna, planetes, satèl·lits i avisos, sense comptes i sense anuncis.
-- [Correspondència Combinatòria entre Horitzó i Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — correspondència matemàtica exploratòria entre entropia d’horitzó i funció gamma, amb dinàmica condicional, sense al·legació de cosmologia validada.
+- [Correspondència Combinatòria entre Horitzó i Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — correspondència matemàtica exploratòria entre entropia d'horitzó i funció gamma, amb dinàmica condicional. Sense al·legació de cosmologia validada.
 - [Litopanspèrmia Mart–Terra](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidències, experiments, models i hipòtesis sobre litopanspèrmia entre Mart i la Terra. El lliurament dels maons, observat; el lliurament de la vida, no demostrat.
-- [Encèlad i els seus oceans](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — recerca independent sobre la ploma d'Encèlad, l'oceà sota el gel i les hipòtesis sobre l'origen del metà. Treball en curs; no s'afirma cap detecció de vida.
+- [Encèlad i els seus oceans](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — recerca sobre la ploma d'Encèlad, l'oceà sota el gel i les hipòtesis sobre l'origen del metà. Treball en curs; no s'afirma cap detecció de vida.
 
 ### Salut
 
-- [Alzheimer SEA-AD](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) — materials d'estudi i recerca, exploratoris i agregats, sense resultats mèdics.
-- [AADR/SCZ](https://www.github.com/aetheria-by/aetheria-aadr-scz) — validació focal SST en esquizofrènia, recerca i estudi, sense resultat mèdic ni clínic.
+- [Alzheimer SEA-AD](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) — materials d'estudi i recerca, exploratoris i agregats. Sense resultats mèdics.
+- [AADR/SCZ](https://www.github.com/aetheria-by/aetheria-aadr-scz) — validació focal SST en esquizofrènia, recerca i estudi. Sense resultat mèdic ni clínic.

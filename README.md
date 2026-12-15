@@ -13,7 +13,7 @@ O código do Aetheria pode ser tomado, lido, copiado, estudado, ensinado e publi
 
 ### Códigos e programação
 
-- [Aetheria](https://www.github.com/aetheria-by/aetheria) — aplicativo de astronomia para Android: noite e dia do céu, Via Láctea, Lua, planetas, satélites e alertas. Sem contas, sem anúncios. Versão atual: **13.8.124**.
+- [Aetheria](https://www.github.com/aetheria-by/aetheria) — aplicativo de astronomia para Android: noite e dia do céu, Via Láctea, Lua, planetas, satélites e alertas. Sem contas, sem anúncios. Versão atual: **13.8.125**.
   - [Funcionalidades e códigos do Aetheria](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) — o código de cada funcionalidade de astronomia, num zip próprio.
 - [Turn Off Sensors](https://github.com/aetheria-by/TurnOffSensors) — módulo para KernelSU e Magisk, a partir do original de [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): desliga a câmera e o microfone quando a tela apaga, e liga de novo quando acende. Android 10 a 18.
 - [Linger](https://github.com/aetheria-by/linger) — módulo para KernelSU: mantém os apps na RAM com a tela desligada, abertura rápida e fluidez a 60 Hz sem cortar notificações nem apps.

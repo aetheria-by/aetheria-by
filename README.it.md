@@ -1,7 +1,6 @@
 ![Ondas gravitacionais](capa-ondas.png)
 
-<h1 align="center">Aetheria</h1>
-<p align="center"><i>Error 417</i></p>
+<h1 align="center">ATH - ERROR 417</h1>
 
 <p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão mais recente" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=versione&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/sito-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 

@@ -8,9 +8,9 @@
 
 ---
 
-<h2 align="center">I lavori</h2>
+<h3 align="center">I lavori</h3>
 
-### Codici e programmazione
+<h4 align="center">01 — Codici e programmazione</h4>
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
@@ -28,7 +28,7 @@ Modulo per KernelSU e Magisk, dall’originale di [WhoFoss](https://github.com/W
 
 Modulo per KernelSU: conserva le applicazioni nella memoria a schermo spento, perché si aprano all’istante e scorrano fluide a 60 Hz, senza sacrificare notifiche né processi.
 
-### Cosmo e origine della vita
+<h4 align="center">02 — Cosmo e origine della vita</h4>
 
 [**Corrispondenza Combinatoria tra Orizzonte ed Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence)
 
@@ -42,7 +42,7 @@ Evidenze, esperimenti, modelli e ipotesi sulla traversata della vita tra Marte e
 
 Indagine sul pennacchio di Encelado, sull’oceano celato sotto il ghiaccio e sulle ipotesi per l’origine del metano. Lavoro in corso; nessuna rilevazione di vita è affermata.
 
-### Salute
+<h4 align="center">03 — Salute</h4>
 
 [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca)
 

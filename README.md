@@ -1,32 +1,42 @@
 ![Ondas gravitacionais](capa-ondas.png)
 
+<h1 align="center">Aetheria</h1>
+<p align="center"><i>Error 417</i></p>
+
 <p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão mais recente" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=vers%C3%A3o&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/site-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 
 <p align="center"><a href="README.md"><img alt="🇧🇷 Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-009739?style=for-the-badge"></a> <a href="README.it.md"><img alt="🇮🇹 Italiano" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9_Italiano-CE2B37?style=for-the-badge"></a> <a href="README.ru.md"><img alt="🇷🇺 Русский" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge"></a> <a href="README.en.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-012169?style=for-the-badge"></a> <a href="README.ca.md"><img alt="🇪🇸 Català" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Catal%C3%A0-C60B1E?style=for-the-badge"></a></p>
 
+---
 
-# Aetheria (Error 417)
+<h2 align="center">Os trabalhos</h2>
+
+### Códigos e programação
+
+| | |
+|---|---|
+| [**Aetheria**](https://www.github.com/aetheria-by/aetheria) | aplicativo de astronomia para Android: noite e dia do céu, Via Láctea, Lua, planetas, satélites e alertas. Sem contas, sem anúncios. Versão atual: **13.8.125**. |
+| [**Funcionalidades e códigos do Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) | o código de cada funcionalidade de astronomia, num zip próprio. |
+| [**Turn Off Sensors**](https://github.com/aetheria-by/TurnOffSensors) | módulo para KernelSU e Magisk, a partir do original de [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): desliga a câmera e o microfone quando a tela apaga, e liga de novo quando acende. Android 10 a 18. |
+| [**Linger**](https://github.com/aetheria-by/linger) | módulo para KernelSU: mantém os apps na RAM com a tela desligada, abertura rápida e fluidez a 60 Hz sem cortar notificações nem apps. |
+
+### Cosmos e origem da vida
+
+| | |
+|---|---|
+| [**Correspondência Combinatória entre Horizonte e Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) | correspondência matemática exploratória entre entropia de horizonte e função gama, com dinâmica condicional. Sem alegação de cosmologia validada. |
+| [**Litopanspermia Marte–Terra**](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) | evidências, experimentos, modelos e hipóteses sobre litopanspermia entre Marte e a Terra. A entrega de tijolos, observada; a entrega de vida, não demonstrada. |
+| [**Encélado e seus oceanos**](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) | pesquisa sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. Trabalho em desenvolvimento; não há detecção de vida afirmada. |
+
+### Saúde
+
+| | |
+|---|---|
+| [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) | materiais de estudo e pesquisa, exploratórios e agregados. Sem resultados médicos. |
+| [**AADR/SCZ**](https://www.github.com/aetheria-by/aetheria-aadr-scz) | validação focal SST em esquizofrenia, pesquisa e estudo. Sem resultado médico ou clínico. |
+
+---
 
 ## Licença — uso não comercial
 
 O código do Aetheria pode ser tomado, lido, copiado, estudado, ensinado e publicado de novo, para uso profissional, científico, acadêmico ou por curiosidade. Não pode ser comercializado, no todo ou em parte. Quem modificar deve dizer que modificou e não pode usar o nome Aetheria para sugerir que é o original ou que tem endosso. Crédito só é exigido quando quem usa é uma empresa, para fins não comerciais gratuitos. O código é fornecido "como está", sem garantias.
-
-## Os trabalhos
-
-### Códigos e programação
-
-- [Aetheria](https://www.github.com/aetheria-by/aetheria) — aplicativo de astronomia para Android: noite e dia do céu, Via Láctea, Lua, planetas, satélites e alertas. Sem contas, sem anúncios. Versão atual: **13.8.125**.
-  - [Funcionalidades e códigos do Aetheria](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) — o código de cada funcionalidade de astronomia, num zip próprio.
-- [Turn Off Sensors](https://github.com/aetheria-by/TurnOffSensors) — módulo para KernelSU e Magisk, a partir do original de [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): desliga a câmera e o microfone quando a tela apaga, e liga de novo quando acende. Android 10 a 18.
-- [Linger](https://github.com/aetheria-by/linger) — módulo para KernelSU: mantém os apps na RAM com a tela desligada, abertura rápida e fluidez a 60 Hz sem cortar notificações nem apps.
-
-### Cosmos e origem da vida
-
-- [Correspondência Combinatória entre Horizonte e Entropia](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) — correspondência matemática exploratória entre entropia de horizonte e função gama, com dinâmica condicional. Sem alegação de cosmologia validada.
-- [Litopanspermia Marte–Terra](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) — evidências, experimentos, modelos e hipóteses sobre litopanspermia entre Marte e a Terra. A entrega de tijolos, observada; a entrega de vida, não demonstrada.
-- [Encélado e seus oceanos](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) — pesquisa sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. Trabalho em desenvolvimento; não há detecção de vida afirmada.
-
-### Saúde
-
-- [Alzheimer SEA-AD](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) — materiais de estudo e pesquisa, exploratórios e agregados. Sem resultados médicos.
-- [AADR/SCZ](https://www.github.com/aetheria-by/aetheria-aadr-scz) — validação focal SST em esquizofrenia, pesquisa e estudo. Sem resultado médico ou clínico.

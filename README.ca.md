@@ -12,27 +12,45 @@
 
 ### Codis i programació
 
-| | |
-|---|---|
-| [**Aetheria**](https://www.github.com/aetheria-by/aetheria) | Astronomia per a Android en la seva integritat: el cel nocturn i el diürn, la Via Làctia, la Lluna, els planetes, els satèl·lits i els avisos. Sense comptes, sense anuncis, sense núvol — tot roman al dispositiu. Versió actual: **13.8.125**. |
-| [**Funcionalitats i codis d'Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) | El codi de cada funcionalitat astronòmica, aplegat i ofert en el seu propi arxiu. |
-| [**Turn Off Sensors**](https://github.com/aetheria-by/TurnOffSensors) | Mòdul per a KernelSU i Magisk, a partir de l’original de [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): apaga càmera i micròfon quan la pantalla s’enfosqueix i els restitueix quan torna a encendre’s. Android 10-18. |
-| [**Linger**](https://github.com/aetheria-by/linger) | Mòdul per a KernelSU: conserva les aplicacions a la memòria amb la pantalla apagada, perquè s’obrin a l’instant i corrin fluides a 60 Hz, sense sacrificar notificacions ni processos. |
+[**Aetheria**](https://www.github.com/aetheria-by/aetheria)
+
+Astronomia per a Android en la seva integritat: el cel nocturn i el diürn, la Via Làctia, la Lluna, els planetes, els satèl·lits i els avisos. Sense comptes, sense anuncis, sense núvol — tot roman al dispositiu. Versió actual: **13.8.125**.
+
+[**Funcionalitats i codis d'Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
+
+El codi de cada funcionalitat astronòmica, aplegat i ofert en el seu propi arxiu.
+
+[**Turn Off Sensors**](https://github.com/aetheria-by/TurnOffSensors)
+
+Mòdul per a KernelSU i Magisk, a partir de l’original de [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): apaga càmera i micròfon quan la pantalla s’enfosqueix i els restitueix quan torna a encendre’s. Android 10-18.
+
+[**Linger**](https://github.com/aetheria-by/linger)
+
+Mòdul per a KernelSU: conserva les aplicacions a la memòria amb la pantalla apagada, perquè s’obrin a l’instant i corrin fluides a 60 Hz, sense sacrificar notificacions ni processos.
 
 ### Cosmos i origen de la vida
 
-| | |
-|---|---|
-| [**Correspondència Combinatòria entre Horitzó i Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) | Correspondència matemàtica exploratòria entre l’entropia de l’horitzó i la funció gamma, sota dinàmica condicional. Sense al·legació de cosmologia validada. |
-| [**Litopanspèrmia Mart–Terra**](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) | Evidències, experiments, models i hipòtesis sobre la travessia de la vida entre Mart i la Terra. El lliurament dels maons, observat; el lliurament de la vida, no demostrat. |
-| [**Encèlad i els seus oceans**](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) | Recerca sobre la ploma d’Encèlad, l’oceà amagat sota el gel i les hipòtesis per a l’origen del metà. Treball en curs; no s’afirma cap detecció de vida. |
+[**Correspondència Combinatòria entre Horitzó i Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence)
+
+Correspondència matemàtica exploratòria entre l’entropia de l’horitzó i la funció gamma, sota dinàmica condicional. Sense al·legació de cosmologia validada.
+
+[**Litopanspèrmia Mart–Terra**](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra)
+
+Evidències, experiments, models i hipòtesis sobre la travessia de la vida entre Mart i la Terra. El lliurament dels maons, observat; el lliurament de la vida, no demostrat.
+
+[**Encèlad i els seus oceans**](https://www.github.com/aetheria-by/aetheria-encelado-oceanos)
+
+Recerca sobre la ploma d’Encèlad, l’oceà amagat sota el gel i les hipòtesis per a l’origen del metà. Treball en curs; no s’afirma cap detecció de vida.
 
 ### Salut
 
-| | |
-|---|---|
-| [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) | Materials d’estudi i recerca, exploratoris i agregats. Sense resultats mèdics. |
-| [**AADR/SCZ**](https://www.github.com/aetheria-by/aetheria-aadr-scz) | Validació focal SST en esquizofrènia: recerca i estudi, sense resultat mèdic ni clínic. |
+[**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca)
+
+Materials d’estudi i recerca, exploratoris i agregats. Sense resultats mèdics.
+
+[**AADR/SCZ**](https://www.github.com/aetheria-by/aetheria-aadr-scz)
+
+Validació focal SST en esquizofrènia: recerca i estudi, sense resultat mèdic ni clínic.
 
 ---
 

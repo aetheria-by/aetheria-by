@@ -1,4 +1,4 @@
-[![Versão mais recente](https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=vers%C3%A3o&color=1a0000&labelColor=000000)](https://github.com/aetheria-by/aetheria/releases/latest) [![Site](https://img.shields.io/badge/site-aetheria-1a0000?style=for-the-badge&labelColor=000000)](https://aetheria-by.github.io/aetheria-site/)
+<p align="center">[![Versão mais recente](https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=vers%C3%A3o&color=1a0000&labelColor=000000)](https://github.com/aetheria-by/aetheria/releases/latest) [![Site](https://img.shields.io/badge/site-aetheria-1a0000?style=for-the-badge&labelColor=000000)](https://aetheria-by.github.io/aetheria-site/)</p>
 
 **Idiomes:**
 

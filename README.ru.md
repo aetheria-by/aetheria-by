@@ -10,7 +10,7 @@
 
 <h3 align="center"><strong>Работы</strong></h3>
 
-<h4 align="center"><strong>01 — Код и программирование</strong></h4>
+<h4><strong>01 — Код и программирование</strong></h4>
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
@@ -28,7 +28,7 @@
 
 Модуль для KernelSU: удерживает приложения в памяти при погашенном экране, чтобы они открывались мгновенно и шли плавно при 60 Гц, не жертвуя ни уведомлениями, ни процессами.
 
-<h4 align="center"><strong>02 — Космос и происхождение жизни</strong></h4>
+<h4><strong>02 — Космос и происхождение жизни</strong></h4>
 
 [**Комбинаторное соответствие между энтропией горизонта и гамма-функцией**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence)
 
@@ -42,7 +42,7 @@
 
 Исследование плюма Энцелада, океана, сокрытого подо льдом, и гипотез происхождения метана. Работа продолжается; обнаружение жизни не утверждается.
 
-<h4 align="center"><strong>03 — Здоровье</strong></h4>
+<h4><strong>03 — Здоровье</strong></h4>
 
 [**Альцгеймер SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca)
 

@@ -15,25 +15,25 @@
 
 | | |
 |---|---|
-| [**Aetheria**](https://www.github.com/aetheria-by/aetheria) | astronomy app for Android: the night and day of the sky, Milky Way, Moon, planets, satellites and alerts. No accounts, no adverts. Current version: **13.8.125**. |
-| [**Aetheria features and code**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) | the code of each astronomy feature, in its own zip. |
-| [**Turn Off Sensors**](https://github.com/aetheria-by/TurnOffSensors) | module for KernelSU and Magisk, based on the original by [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): turns off the camera and microphone when the screen turns off, and back on when it turns on. Android 10 to 18. |
-| [**Linger**](https://github.com/aetheria-by/linger) | module for KernelSU: keeps apps in RAM with the screen off, fast opening and 60 Hz fluidity without cutting notifications or apps. |
+| [**Aetheria**](https://www.github.com/aetheria-by/aetheria) | Astronomy for Android in its wholeness: the night sky and the day sky, the Milky Way, the Moon, the planets, the satellites and the alerts. No accounts, no adverts, no cloud — everything remains on the device. Current version: **13.8.125**. |
+| [**Aetheria features and code**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) | The code behind each astronomical feature, gathered and offered in its own archive. |
+| [**Turn Off Sensors**](https://github.com/aetheria-by/TurnOffSensors) | A module for KernelSU and Magisk, after the original by [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): it extinguishes camera and microphone when the screen goes dark, and restores them when it lights again. Android 10 to 18. |
+| [**Linger**](https://github.com/aetheria-by/linger) | A module for KernelSU: it keeps applications resident in memory with the screen off, so they open at once and run fluid at 60 Hz, without sacrificing notifications or processes. |
 
 ### Cosmos and origin of life
 
 | | |
 |---|---|
-| [**Combinatorial Horizon-Entropy Correspondence**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) | an exploratory mathematical correspondence between horizon entropy and the gamma function, with conditional dynamics. No claim of validated cosmology. |
-| [**Lithopanspermia Mars–Earth**](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) | evidence, experiments, models and hypotheses on lithopanspermia between Mars and Earth. Delivery of the building blocks, observed; delivery of life, not demonstrated. |
-| [**Enceladus and its oceans**](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) | research on the Enceladus plume, the ocean beneath the ice and hypotheses for the origin of methane. Work in progress; no detection of life is claimed. |
+| [**Combinatorial Horizon-Entropy Correspondence**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) | An exploratory mathematical correspondence between horizon entropy and the gamma function, under conditional dynamics. No claim of validated cosmology. |
+| [**Lithopanspermia Mars–Earth**](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) | Evidence, experiments, models and hypotheses on the passage of life between Mars and Earth. The delivery of the building blocks, observed; the delivery of life, not demonstrated. |
+| [**Enceladus and its oceans**](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) | An investigation of the Enceladus plume, the ocean hidden beneath the ice, and the hypotheses for the origin of its methane. Work in progress; no detection of life is claimed. |
 
 ### Health
 
 | | |
 |---|---|
-| [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) | study and research materials, exploratory and aggregate. No medical results. |
-| [**AADR/SCZ**](https://www.github.com/aetheria-by/aetheria-aadr-scz) | focal SST validation in schizophrenia, research and study. No medical or clinical result. |
+| [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) | Study and research materials, exploratory and aggregate. No medical results. |
+| [**AADR/SCZ**](https://www.github.com/aetheria-by/aetheria-aadr-scz) | Focal SST validation in schizophrenia: research and study, with no medical or clinical result. |
 
 ---
 

@@ -8,9 +8,9 @@
 
 ---
 
-<h2 align="center">Els treballs</h2>
+<h3 align="center">Els treballs</h3>
 
-### Codis i programació
+<h4 align="center">01 — Codis i programació</h4>
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
@@ -28,7 +28,7 @@ Mòdul per a KernelSU i Magisk, a partir de l’original de [WhoFoss](https://gi
 
 Mòdul per a KernelSU: conserva les aplicacions a la memòria amb la pantalla apagada, perquè s’obrin a l’instant i corrin fluides a 60 Hz, sense sacrificar notificacions ni processos.
 
-### Cosmos i origen de la vida
+<h4 align="center">02 — Cosmos i origen de la vida</h4>
 
 [**Correspondència Combinatòria entre Horitzó i Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence)
 
@@ -42,7 +42,7 @@ Evidències, experiments, models i hipòtesis sobre la travessia de la vida entr
 
 Recerca sobre la ploma d’Encèlad, l’oceà amagat sota el gel i les hipòtesis per a l’origen del metà. Treball en curs; no s’afirma cap detecció de vida.
 
-### Salut
+<h4 align="center">03 — Salut</h4>
 
 [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca)
 

@@ -1,6 +1,6 @@
 ![Ondas gravitacionais](capa-ondas.png)
 
-<h3 align="center">ATH - ERROR 417</h3>
+<h3 align="center"><strong>ATH - ERROR 417</strong></h3>
 
 <p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão mais recente" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=versi%C3%B3&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/web-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 
@@ -8,9 +8,9 @@
 
 ---
 
-<h3 align="center">Els treballs</h3>
+<h3 align="center"><strong>Els treballs</strong></h3>
 
-<h4 align="center">01 — Codis i programació</h4>
+<h4 align="center"><strong>01 — Codis i programació</strong></h4>
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
@@ -28,7 +28,7 @@ Mòdul per a KernelSU i Magisk, a partir de l’original de [WhoFoss](https://gi
 
 Mòdul per a KernelSU: conserva les aplicacions a la memòria amb la pantalla apagada, perquè s’obrin a l’instant i corrin fluides a 60 Hz, sense sacrificar notificacions ni processos.
 
-<h4 align="center">02 — Cosmos i origen de la vida</h4>
+<h4 align="center"><strong>02 — Cosmos i origen de la vida</strong></h4>
 
 [**Correspondència Combinatòria entre Horitzó i Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence)
 
@@ -42,7 +42,7 @@ Evidències, experiments, models i hipòtesis sobre la travessia de la vida entr
 
 Recerca sobre la ploma d’Encèlad, l’oceà amagat sota el gel i les hipòtesis per a l’origen del metà. Treball en curs; no s’afirma cap detecció de vida.
 
-<h4 align="center">03 — Salut</h4>
+<h4 align="center"><strong>03 — Salut</strong></h4>
 
 [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca)
 

@@ -8,9 +8,9 @@
 
 ---
 
-<h2 align="center">The works</h2>
+<h3 align="center">The works</h3>
 
-### Code and programming
+<h4 align="center">01 — Code and programming</h4>
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
@@ -28,7 +28,7 @@ A module for KernelSU and Magisk, after the original by [WhoFoss](https://github
 
 A module for KernelSU: it keeps applications resident in memory with the screen off, so they open at once and run fluid at 60 Hz, without sacrificing notifications or processes.
 
-### Cosmos and origin of life
+<h4 align="center">02 — Cosmos and origin of life</h4>
 
 [**Combinatorial Horizon-Entropy Correspondence**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence)
 
@@ -42,7 +42,7 @@ Evidence, experiments, models and hypotheses on the passage of life between Mars
 
 An investigation of the Enceladus plume, the ocean hidden beneath the ice, and the hypotheses for the origin of its methane. Work in progress; no detection of life is claimed.
 
-### Health
+<h4 align="center">03 — Health</h4>
 
 [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca)
 

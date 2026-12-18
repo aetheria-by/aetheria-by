@@ -12,27 +12,45 @@
 
 ### Códigos e programação
 
-| | |
-|---|---|
-| [**Aetheria**](https://www.github.com/aetheria-by/aetheria) | Astronomia para Android em sua inteireza: o céu noturno e o diurno, a Via Láctea, a Lua, os planetas, os satélites e os alertas. Sem contas, sem anúncios, sem nuvem — tudo permanece no aparelho. Versão atual: **13.8.125**. |
-| [**Funcionalidades e códigos do Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md) | O código de cada funcionalidade astronômica, reunido e oferecido em seu próprio arquivo. |
-| [**Turn Off Sensors**](https://github.com/aetheria-by/TurnOffSensors) | Módulo para KernelSU e Magisk, a partir do original de [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): extingue câmera e microfone quando a tela se apaga e os restitui quando ela volta a acender. Android 10 a 18. |
-| [**Linger**](https://github.com/aetheria-by/linger) | Módulo para KernelSU: conserva os aplicativos na memória com a tela apagada, para que se abram de imediato e corram fluidos a 60 Hz, sem sacrificar notificações nem processos. |
+[**Aetheria**](https://www.github.com/aetheria-by/aetheria)
+
+Astronomia para Android em sua inteireza: o céu noturno e o diurno, a Via Láctea, a Lua, os planetas, os satélites e os alertas. Sem contas, sem anúncios, sem nuvem — tudo permanece no aparelho. Versão atual: **13.8.125**.
+
+[**Funcionalidades e códigos do Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
+
+O código de cada funcionalidade astronômica, reunido e oferecido em seu próprio arquivo.
+
+[**Turn Off Sensors**](https://github.com/aetheria-by/TurnOffSensors)
+
+Módulo para KernelSU e Magisk, a partir do original de [WhoFoss](https://github.com/WhoFoss/TurnOffSensors): extingue câmera e microfone quando a tela se apaga e os restitui quando ela volta a acender. Android 10 a 18.
+
+[**Linger**](https://github.com/aetheria-by/linger)
+
+Módulo para KernelSU: conserva os aplicativos na memória com a tela apagada, para que se abram de imediato e corram fluidos a 60 Hz, sem sacrificar notificações nem processos.
 
 ### Cosmos e origem da vida
 
-| | |
-|---|---|
-| [**Correspondência Combinatória entre Horizonte e Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence) | Correspondência matemática exploratória entre a entropia do horizonte e a função gama, sob dinâmica condicional. Nenhuma alegação de cosmologia validada. |
-| [**Litopanspermia Marte–Terra**](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra) | Evidências, experimentos, modelos e hipóteses sobre a travessia da vida entre Marte e a Terra. A entrega dos tijolos, observada; a entrega da vida, não demonstrada. |
-| [**Encélado e seus oceanos**](https://www.github.com/aetheria-by/aetheria-encelado-oceanos) | Investigação da pluma de Encélado, do oceano oculto sob o gelo e das hipóteses para a origem do metano. Trabalho em curso; nenhuma detecção de vida é afirmada. |
+[**Correspondência Combinatória entre Horizonte e Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence)
+
+Correspondência matemática exploratória entre a entropia do horizonte e a função gama, sob dinâmica condicional. Nenhuma alegação de cosmologia validada.
+
+[**Litopanspermia Marte–Terra**](https://www.github.com/aetheria-by/aetheria-litopanspermia-marte-terra)
+
+Evidências, experimentos, modelos e hipóteses sobre a travessia da vida entre Marte e a Terra. A entrega dos tijolos, observada; a entrega da vida, não demonstrada.
+
+[**Encélado e seus oceanos**](https://www.github.com/aetheria-by/aetheria-encelado-oceanos)
+
+Investigação da pluma de Encélado, do oceano oculto sob o gelo e das hipóteses para a origem do metano. Trabalho em curso; nenhuma detecção de vida é afirmada.
 
 ### Saúde
 
-| | |
-|---|---|
-| [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca) | Materiais de estudo e pesquisa, exploratórios e agregados. Sem resultados médicos. |
-| [**AADR/SCZ**](https://www.github.com/aetheria-by/aetheria-aadr-scz) | Validação focal SST na esquizofrenia: pesquisa e estudo, sem resultado médico ou clínico. |
+[**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca)
+
+Materiais de estudo e pesquisa, exploratórios e agregados. Sem resultados médicos.
+
+[**AADR/SCZ**](https://www.github.com/aetheria-by/aetheria-aadr-scz)
+
+Validação focal SST na esquizofrenia: pesquisa e estudo, sem resultado médico ou clínico.
 
 ---
 

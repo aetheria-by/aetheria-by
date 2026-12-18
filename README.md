@@ -1,6 +1,6 @@
 ![Ondas gravitacionais](capa-ondas.png)
 
-<h3 align="center">ATH - ERROR 417</h3>
+<h3 align="center"><strong>ATH - ERROR 417</strong></h3>
 
 <p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão mais recente" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=vers%C3%A3o&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/site-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 
@@ -8,9 +8,9 @@
 
 ---
 
-<h3 align="center">Os trabalhos</h3>
+<h3 align="center"><strong>Os trabalhos</strong></h3>
 
-<h4 align="center">01 — Códigos e programação</h4>
+<h4 align="center"><strong>01 — Códigos e programação</strong></h4>
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
@@ -28,7 +28,7 @@ Módulo para KernelSU e Magisk, a partir do original de [WhoFoss](https://github
 
 Módulo para KernelSU: conserva os aplicativos na memória com a tela apagada, para que se abram de imediato e corram fluidos a 60 Hz, sem sacrificar notificações nem processos.
 
-<h4 align="center">02 — Cosmos e origem da vida</h4>
+<h4 align="center"><strong>02 — Cosmos e origem da vida</strong></h4>
 
 [**Correspondência Combinatória entre Horizonte e Entropia**](https://www.github.com/aetheria-by/aetheria-combinatorial-horizon-entropy-correspondence)
 
@@ -42,7 +42,7 @@ Evidências, experimentos, modelos e hipóteses sobre a travessia da vida entre 
 
 Investigação da pluma de Encélado, do oceano oculto sob o gelo e das hipóteses para a origem do metano. Trabalho em curso; nenhuma detecção de vida é afirmada.
 
-<h4 align="center">03 — Saúde</h4>
+<h4 align="center"><strong>03 — Saúde</strong></h4>
 
 [**Alzheimer SEA-AD**](https://www.github.com/aetheria-by/aetheria-alzheimer-pca)
 

@@ -26,7 +26,7 @@ Modulo per KernelSU e Magisk, dall’originale di [WhoFoss](https://github.com/W
 
 [**Linger**](https://github.com/aetheria-by/linger)
 
-Modulo per KernelSU: conserva le applicazioni nella memoria a schermo spento, perché si aprano all’istante e scorrano fluide a 60 Hz, senza sacrificare notifiche né processi.
+Modulo per KernelSU: mantiene le applicazioni vive nella RAM, comprime la memoria inattiva in ZRAM da 3 GB e disattiva i meccanismi di sistema che uccidono i processi in background. Fluidità a 60 e 120 Hz senza scatti. Versione attuale: **r15**.
 
 <h4><strong>02 — Cosmo e origine della vita</strong></h4>
 

@@ -26,7 +26,7 @@ Mòdul per a KernelSU i Magisk, a partir de l’original de [WhoFoss](https://gi
 
 [**Linger**](https://github.com/aetheria-by/linger)
 
-Mòdul per a KernelSU: conserva les aplicacions a la memòria amb la pantalla apagada, perquè s’obrin a l’instant i corrin fluides a 60 Hz, sense sacrificar notificacions ni processos.
+Mòdul per a KernelSU: manté les aplicacions vives a la RAM, comprimeix la memòria inactiva en ZRAM de 3 GB i desactiva els mecanismes del sistema que maten processos en segon pla. Fluïdesa a 60 i 120 Hz sense entrebancs. Versió actual: **r15**.
 
 <h4><strong>02 — Cosmos i origen de la vida</strong></h4>
 

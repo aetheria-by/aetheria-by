@@ -26,7 +26,7 @@ A module for KernelSU and Magisk, after the original by [WhoFoss](https://github
 
 [**Linger**](https://github.com/aetheria-by/linger)
 
-A module for KernelSU: it keeps applications resident in memory with the screen off, so they open at once and run fluid at 60 Hz, without sacrificing notifications or processes.
+KernelSU module: keeps applications alive in RAM, compresses idle memory into 3 GB ZRAM and disables the system mechanisms that kill background processes. Fluid 60 and 120 Hz without stutter. Current version: **r15**.
 
 <h4><strong>02 — Cosmos and origin of life</strong></h4>
 

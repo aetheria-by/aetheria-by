@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão mais recente" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=versione&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/sito-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 
-<p align="center"><a href="README.md"><img alt="🇧🇷 Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-009739?style=for-the-badge"></a> <a href="README.it.md"><img alt="🇮🇹 Italiano" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9_Italiano-CE2B37?style=for-the-badge"></a> <a href="README.ru.md"><img alt="🇷🇺 Русский" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge"></a> <a href="README.en.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-012169?style=for-the-badge"></a> <a href="README.ca.md"><img alt="🇪🇸 Català" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Catal%C3%A0-C60B1E?style=for-the-badge"></a></p>
+<p align="center"><a href="README.md"><img alt="🇧🇷 Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-009739?style=for-the-badge"></a> <a href="README.it.md"><img alt="🇮🇹 Italiano" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9_Italiano-CE2B37?style=for-the-badge"></a> <a href="README.ru.md"><img alt="🇷🇺 Русский" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge"></a> <a href="README.sco.md"><img alt="Scots" src="https://img.shields.io/badge/Scots-0065BF?style=for-the-badge"></a> <a href="README.en.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-012169?style=for-the-badge"></a> <a href="README.ca.md"><img alt="🇪🇸 Català" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Catal%C3%A0-C60B1E?style=for-the-badge"></a></p>
 
 ---
 
@@ -57,3 +57,4 @@ Validazione focale SST nella schizofrenia: ricerca e studio, senza risultato med
 ## Licenza — uso non commerciale
 
 Il codice di Aetheria può essere preso, letto, copiato, studiato, insegnato e ripubblicato, per uso professionale, scientifico, accademico o per semplice curiosità. Non può essere commercializzato, in tutto o in parte. Chi lo modifica deve dichiararlo e non può usare il nome Aetheria per suggerire che sia l'originale o che sia approvato. Il credito è richiesto solo quando chi usa il codice è un'azienda, per fini non commerciali (gratuiti). Il codice è fornito "così com'è", senza garanzie.
+

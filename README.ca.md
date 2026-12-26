@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Astronomia per a Android en la seva integritat: el cel nocturn i el diürn, la Via Làctia, la Lluna, els planetes, els satèl·lits i els avisos. Sense comptes, sense anuncis, sense núvol — tot roman al dispositiu. Versió actual: **13.8.125**.
+Astronomia per a Android en la seva integritat: el cel nocturn i el diürn, la Via Làctia, la Lluna, els planetes, els satèl·lits i els avisos. Sense comptes, sense anuncis, sense núvol — tot roman al dispositiu. Versió actual: **13.8.126 Beta Preview**, prèvia de la 13.8.200.
 
 [**Funcionalitats i codis d'Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
 
@@ -28,7 +28,7 @@ Mòdul per a KernelSU i Magisk, a partir de l’original de [WhoFoss](https://gi
 
 [**Linger**](https://github.com/aetheria-by/linger)
 
-Mòdul per a KernelSU: manté les aplicacions vives a la RAM, comprimeix la memòria inactiva en ZRAM de 3 GB i desactiva els mecanismes del sistema que maten processos en segon pla. Fluïdesa a 60 i 120 Hz sense entrebancs. Versió actual: **r15**.
+Mòdul per a KernelSU: manté les aplicacions vives a la RAM, comprimeix la memòria inactiva en ZRAM de 3 GB i desactiva els mecanismes del sistema que maten processos en segon pla. Fluïdesa a 60 i 120 Hz sense entrebancs. Versió actual: **r15.1 mini**.
 
 <h4><strong>02 — Cosmos i origen de la vida</strong></h4>
 

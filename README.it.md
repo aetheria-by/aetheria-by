@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Astronomia per Android nella sua interezza: il cielo notturno e quello diurno, la Via Lattea, la Luna, i pianeti, i satelliti e gli avvisi. Senza account, senza pubblicità, senza cloud — tutto resta sul dispositivo. Versione attuale: **13.8.125**.
+Astronomia per Android nella sua interezza: il cielo notturno e quello diurno, la Via Lattea, la Luna, i pianeti, i satelliti e gli avvisi. Senza account, senza pubblicità, senza cloud — tutto resta sul dispositivo. Versione attuale: **13.8.126 Beta Preview**, anteprima della 13.8.200.
 
 [**Funzionalità e codici di Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
 
@@ -28,7 +28,7 @@ Modulo per KernelSU e Magisk, dall’originale di [WhoFoss](https://github.com/W
 
 [**Linger**](https://github.com/aetheria-by/linger)
 
-Modulo per KernelSU: mantiene le applicazioni vive nella RAM, comprime la memoria inattiva in ZRAM da 3 GB e disattiva i meccanismi di sistema che uccidono i processi in background. Fluidità a 60 e 120 Hz senza scatti. Versione attuale: **r15**.
+Modulo per KernelSU: mantiene le applicazioni vive nella RAM, comprime la memoria inattiva in ZRAM da 3 GB e disattiva i meccanismi di sistema che uccidono i processi in background. Fluidità a 60 e 120 Hz senza scatti. Versione attuale: **r15.1 mini**.
 
 <h4><strong>02 — Cosmo e origine della vita</strong></h4>
 

@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Astronomy for Android in aw its hale: the nicht sky an the day sky, the Milky Way, the Mune, the planets, the satellites an the alerts. Nae accoonts, nae adverts, nae clood — awthin bides on the device. Version the noo: **13.8.125**.
+Astronomy for Android in aw its hale: the nicht sky an the day sky, the Milky Way, the Mune, the planets, the satellites an the alerts. Nae accoonts, nae adverts, nae clood — awthin bides on the device. Version the noo: **13.8.126 Beta Preview**, a preview o the 13.8.200.
 
 [**Aetheria features an code**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.sco.md)
 
@@ -28,7 +28,7 @@ A module for KernelSU an Magisk, efter the original bi [WhoFoss](https://github.
 
 [**Linger**](https://github.com/aetheria-by/linger)
 
-KernelSU module: hauds applications alive in RAM, squeezes idle memory intae 3 GB ZRAM an switches aff the system mechanisms that kill background processes. Smooth 60 an 120 Hz wi nae stutter. Version the noo: **r15**.
+KernelSU module: hauds applications alive in RAM, squeezes idle memory intae 3 GB ZRAM an switches aff the system mechanisms that kill background processes. Smooth 60 an 120 Hz wi nae stutter. Version the noo: **r15.1 mini**.
 
 <h4><strong>02 — Cosmos an the origin o life</strong></h4>
 

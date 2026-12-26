@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Astronomy for Android in its wholeness: the night sky and the day sky, the Milky Way, the Moon, the planets, the satellites and the alerts. No accounts, no adverts, no cloud — everything remains on the device. Current version: **13.8.125**.
+Astronomy for Android in its wholeness: the night sky and the day sky, the Milky Way, the Moon, the planets, the satellites and the alerts. No accounts, no adverts, no cloud — everything remains on the device. Current version: **13.8.126 Beta Preview**, a preview of 13.8.200.
 
 [**Aetheria features and code**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
 
@@ -28,7 +28,7 @@ A module for KernelSU and Magisk, after the original by [WhoFoss](https://github
 
 [**Linger**](https://github.com/aetheria-by/linger)
 
-KernelSU module: keeps applications alive in RAM, compresses idle memory into 3 GB ZRAM and disables the system mechanisms that kill background processes. Fluid 60 and 120 Hz without stutter. Current version: **r15**.
+KernelSU module: keeps applications alive in RAM, compresses idle memory into 3 GB ZRAM and disables the system mechanisms that kill background processes. Fluid 60 and 120 Hz without stutter. Current version: **r15.1 mini**.
 
 <h4><strong>02 — Cosmos and origin of life</strong></h4>
 

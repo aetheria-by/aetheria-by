@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Астрономия для Android во всей её полноте: ночное и дневное небо, Млечный Путь, Луна, планеты, спутники и уведомления. Без учётных записей, без рекламы, без облака — всё остаётся на устройстве. Текущая версия: [**13.8.128 Beta Preview**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.128). Анонс [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200) опубликован, выход — 31 декабря 2026 года в 18:00 (время Сан-Паулу, UTC−3).
+Астрономия для Android во всей её полноте: ночное и дневное небо, Млечный Путь, Луна, планеты, спутники и уведомления. Без учётных записей, без рекламы, без облака — всё остаётся на устройстве. Текущая версия: [**13.8.128 Beta Preview**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.128). Анонс [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200) опубликован; версия проходит итоговую проверку, выход по-прежнему — 31 декабря 2026 года в 18:00 (время Сан-Паулу, UTC−3).
 
 [**Функции и код Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
 

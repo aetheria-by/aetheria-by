@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Astronomia per a Android en la seva integritat: el cel nocturn i el diürn, la Via Làctia, la Lluna, els planetes, els satèl·lits i els avisos. Sense comptes, sense anuncis, sense núvol — tot roman al dispositiu. Versió actual: [**13.8.128 Beta Preview**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.128). Anunciament de la [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200) publicat, llançament el 31 de desembre de 2026 a les 18 h (hora de São Paulo, UTC−3).
+Astronomia per a Android en la seva integritat: el cel nocturn i el diürn, la Via Làctia, la Lluna, els planetes, els satèl·lits i els avisos. Sense comptes, sense anuncis, sense núvol — tot roman al dispositiu. Versió actual: [**13.8.128 Beta Preview**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.128). Anunciament de la [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200) publicat; la versió és en validació final, amb llançament mantingut el 31 de desembre de 2026 a les 18 h (hora de São Paulo, UTC−3).
 
 [**Funcionalitats i codis d'Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
 

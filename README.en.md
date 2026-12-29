@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Astronomy for Android in its wholeness: the night sky and the day sky, the Milky Way, the Moon, the planets, the satellites and the alerts. No accounts, no adverts, no cloud — everything remains on the device. Current version: [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200). The last update of the year.
+Astronomy for Android in its wholeness: the night sky and the day sky, the Milky Way, the Moon, the planets, the satellites and the alerts. No accounts, no adverts, no cloud — everything remains on the device. Current version: [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200).
 
 [**Aetheria features and code**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
 

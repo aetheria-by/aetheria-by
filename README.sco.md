@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Astronomy for Android in aw its hale: the nicht sky an the day sky, the Milky Way, the Mune, the planets, the satellites an the alerts. Nae accoonts, nae adverts, nae clood — awthin bides on the device. Version the noo: [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200). The last update o the year.
+Astronomy for Android in aw its hale: the nicht sky an the day sky, the Milky Way, the Mune, the planets, the satellites an the alerts. Nae accoonts, nae adverts, nae clood — awthin bides on the device. Version the noo: [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200).
 
 [**Aetheria features an code**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.sco.md)
 

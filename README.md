@@ -16,7 +16,7 @@ An A say guid-bye.
 
 [**Aetheria**](https://www.github.com/aetheria-by/aetheria)
 
-Astronomia para Android em sua inteireza: o céu noturno e o diurno, a Via Láctea, a Lua, os planetas, os satélites e os alertas. Sem contas, sem anúncios, sem nuvem — tudo permanece no aparelho. Versão atual: [**13.8.128 Beta Preview**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.128). Anunciamento da [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200) publicado; a versão está em validação final, com lançamento mantido em 31 de dezembro de 2026, às 18h (horário de São Paulo, UTC−3).
+Astronomia para Android em sua inteireza: o céu noturno e o diurno, a Via Láctea, a Lua, os planetas, os satélites e os alertas. Sem contas, sem anúncios, sem nuvem — tudo permanece no aparelho. Versão atual: [**13.8.200**](https://github.com/aetheria-by/aetheria/releases/tag/13.8.200). Última atualização do ano.
 
 [**Funcionalidades e códigos do Aetheria**](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md)
 
